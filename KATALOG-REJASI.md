@@ -1,18 +1,27 @@
-# O‘zbek tilidagi katalog nomzodlari — nashr tekshiruvini kutmoqda
+# O‘zbek tilidagi katalog — e'lon qilingan nashrlar va nomzodlar
 
-Quyidagi ro‘yxat dastlabki tadqiqot natijasidir. Bu huquqiy xulosa ham, yuklab olish uchun e'lon qilingan kitoblar katalogi ham emas.
+Ushbu hujjat katalog reyestridir, huquqiy xulosa emas. Kitob fayllari GitHub Releases orqali tarqatiladi; omborning Git tarmog‘ida faqat hujjatlar saqlanadi.
 
-| Asar | Muallif | Vafot etgan yil | Manba nomzodi | Holat |
-|---|---|---:|---|---|
-| Xamsa | Alisher Navoiy | 1501 | Ishonchli raqamli kutubxona / qo‘lyozma faksimilesi | Aniq matn va nashrni tekshirish |
-| Boburnoma | Zahiriddin Muhammad Bobur | 1530 | Ishonchli raqamli kutubxona | O‘zbekcha matnning aynan qaysi nashr ekanini tekshirish |
-| O‘tkan kunlar | Abdulla Qodiriy | 1938 | Ishonchli raqamli kutubxona | Matn, imlo tahriri va nashr huquqlarini tekshirish |
-| Mehrobdan chayon | Abdulla Qodiriy | 1938 | Ishonchli raqamli kutubxona | Matn, imlo tahriri va nashr huquqlarini tekshirish |
-| Kecha va kunduz | Cho‘lpon | 1938 | Ishonchli raqamli kutubxona | Matn, imlo tahriri va nashr huquqlarini tekshirish |
-| Qiyomat | Fitrat | 1938 | Ishonchli raqamli kutubxona | Aniq matn va nashrni tekshirish |
+## Amaldagi e'lon qilingan nashrlar
 
-## Yuklashdan oldingi majburiy tekshiruv
+| Asar | Fayl | Reliz |
+|---|---|---|
+| O‘tkan kunlar | Tuzatilgan EPUB | [litera-readable-v2-2026-12-26](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-readable-v2-2026-12-26) |
+| Turkiy Guliston yoxud axloq | Tuzatilgan EPUB | [litera-readable-v2-2026-12-26](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-readable-v2-2026-12-26) |
+| Kecha va kunduz | Tuzatilgan EPUB | [litera-readable-v2-2026-12-26](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-readable-v2-2026-12-26) |
 
-O‘zbekistonda mualliflik huquqining umumiy muddati muallif hayoti davomida va vafotidan keyin 70 yil. Muddat keyingi yilning 1-yanvaridan hisoblanadi. Asarning kelib chiqish mamlakati va xalqaro qoidalar ham tekshiriladi. Zamonaviy nashr, lotin yozuviga o‘girish, imlo tahriri, tarjima, muqova, izoh va rasmlar alohida huquqlarga ega bo‘lishi mumkin. Aynan yuklanadigan faylning manbasi va huquqiy holati tasdiqlanishi kerak.
+Dastlabki litera-catalog-2026-12-26 relizidagi uchta EPUB format xatolari sabab SUPERSEDED — DO NOT USE deb belgilangan. Ular faqat tarixiy audit uchun saqlanadi; v2 relizidagi fayllardan foydalaning.
 
-Bu ro‘yxat bilan birorta kitob fayli e'lon qilinmagan. Faqat aniq nashr tekshirilgandan keyin yuklash mumkin.
+## Nomzodlar navbati — hali bu omborda e'lon qilinmagan
+
+| Asar | Muallif | Manba nomzodi | Keyingi tekshiruv |
+|---|---|---|---|
+| Xamsa | Alisher Navoiy | Ishonchli raqamli kutubxona / qo‘lyozma faksimilesi | Aniq nashr, matnning to‘liqligi va huquqlar |
+| Boburnoma | Zahiriddin Muhammad Bobur | Ishonchli raqamli kutubxona | Matn versiyasi, transkripsiya va huquqlar |
+| Mehrobdan chayon | Abdulla Qodiriy | Ishonchli raqamli kutubxona | Matnning to‘liqligi, imlo tahriri va huquqlar |
+| Qiyomat | Fitrat | Ishonchli raqamli kutubxona | Aniq nashr va huquqlar |
+| Sarob | Abdulla Qahhor | Ishonchli raqamli kutubxona | Mualliflik muddati, manba va nashr huquqlari |
+
+## Yuklashdan oldingi tekshiruv
+
+Asarning o‘zi jamoat mulkida bo‘lishi zamonaviy nashr, lotin yozuviga o‘girish, imlo tahriri, tarjima, muqova, izoh yoki rasmlarning huquqlarini avtomatik ravishda hal qilmaydi. Har bir aniq fayl uchun manba, nashr, matnning to‘liqligi, SHA-256, huquqiy asos, tarqatish hududi, mualliflik ko‘rsatkichlari va litsenziya shartlari qayd etilishi kerak. Har qanday qism tekshirilmagan bo‘lsa, fayl ommaga chiqarilmaydi.
