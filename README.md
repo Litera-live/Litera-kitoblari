@@ -30,3 +30,8 @@ Reliz sahifasining o‘zi fayl havolasi emas. Faylni qayta ishlatishdan oldin an
 ## Nashr qilish qoidasi
 
 Ochiq GitHub Release fayllarini hamma yuklab olishi mumkin. Fayl internetda topilgani yoki asarning o‘zi jamoat mulkiga o‘tgani uning zamonaviy nashri, tarjimasi, muqovasi, rasmlari, skani yoki boshqa materiallarini tarqatish huquqini avtomatik bermaydi. Har bir tarkibiy qism alohida tekshiriladi; huquqiy asos noaniq bo‘lsa, fayl ommaga chiqarilmaydi.
+
+
+## Nomzodlarni o‘rganish ro‘yxati
+
+[1-batch — 12 ta mumtoz adabiyot nomzodi](BATCH-01-CANDIDATES.md). Bu tadqiqot ro‘yxati, nashrga tayyor yoki huquqi to‘liq tasdiqlangan fayllar ro‘yxati emas. Yuklashdan oldin aniq manba nashri, matn to‘liqligi, tahririy materiallar, litsenziya va tarqatish hududi tekshiriladi.
