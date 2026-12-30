@@ -31,3 +31,9 @@ Asarning o‘zi jamoat mulkida bo‘lishi zamonaviy nashr, lotin yozuviga o‘gi
 - [Bog‘chasaroy fontani — Usmon Nosir tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-pushkin-bakhchisaray-2026-12-31).
 - Tarkibi: EPUB, TXT, Litera original muqovasi, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md va SHA256SUMS.txt.
 - Huquqiy baho faqat O‘zbekiston uchun: 1996-yilgi qonunning 50 yillik muddati bo‘yicha 1944-yilda vafot etgan tarjimonning huquq muddati 1994-yil 31-dekabrda tugagan; 2021-yilgi o‘zgartirishda avval tugagan huquqlarni qayta tiklash haqida ochiq qoida aniqlanmadi. Bu tahririy baho, rasmiy yuridik xulosa emas.
+
+## 2026-yil 31-dekabr — yangi o‘zbekcha nashr
+
+- [Yeger — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-the-huntsman-2026-12-31).
+- Tarkibi: EPUB, TXT, original Litera muqovasi, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md va SHA256SUMS.txt.
+- Matn 2015-yilgi Buqalamun to‘plamidan transkripsiya qilindi; 1933-yilgi bibliografik qayd alohida ko‘rsatilgan, ammo 1933-yilgi nusxa bilan to‘liq kollatsiya da'vo qilinmaydi. Huquqiy baho hududlar bo‘yicha cheklangan va rasmiy yuridik xulosa emas.
