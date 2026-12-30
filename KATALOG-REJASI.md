@@ -25,3 +25,9 @@ Dastlabki litera-catalog-2026-12-26 relizidagi uchta EPUB format xatolari sabab 
 ## Yuklashdan oldingi tekshiruv
 
 Asarning o‘zi jamoat mulkida bo‘lishi zamonaviy nashr, lotin yozuviga o‘girish, imlo tahriri, tarjima, muqova, izoh yoki rasmlarning huquqlarini avtomatik ravishda hal qilmaydi. Har bir aniq fayl uchun manba, nashr, matnning to‘liqligi, SHA-256, huquqiy asos, tarqatish hududi, mualliflik ko‘rsatkichlari va litsenziya shartlari qayd etilishi kerak. Har qanday qism tekshirilmagan bo‘lsa, fayl ommaga chiqarilmaydi.
+
+## 2026-yil 31-dekabr — yangi o‘zbekcha nashr
+
+- [Bog‘chasaroy fontani — Usmon Nosir tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-pushkin-bakhchisaray-2026-12-31).
+- Tarkibi: EPUB, TXT, Litera original muqovasi, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md va SHA256SUMS.txt.
+- Huquqiy baho faqat O‘zbekiston uchun: 1996-yilgi qonunning 50 yillik muddati bo‘yicha 1944-yilda vafot etgan tarjimonning huquq muddati 1994-yil 31-dekabrda tugagan; 2021-yilgi o‘zgartirishda avval tugagan huquqlarni qayta tiklash haqida ochiq qoida aniqlanmadi. Bu tahririy baho, rasmiy yuridik xulosa emas.

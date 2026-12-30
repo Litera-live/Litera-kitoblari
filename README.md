@@ -40,3 +40,7 @@ Ochiq GitHub Release fayllarini hamma yuklab olishi mumkin. Fayl internetda topi
 ## Litera original muqovalari
 
 Litera uchun yaratilgan uzbekcha muqovalar, SHA-256 nazorati va foydalanish doirasi uchun [COVER-ARTWORK.md](COVER-ARTWORK.md) sahifasiga qarang.
+
+## Yangi uch tilli asar — 2026-yil 31-dekabr
+
+Aleksandr Pushkinning **Bog‘chasaroy fontani** asari Usmon Nosir tarjimasida [litera-pushkin-bakhchisaray-2026-12-31](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-pushkin-bakhchisaray-2026-12-31) relizida e'lon qilindi. Relizda EPUB, TXT, Litera uchun yaratilgan original muqova, manba va huquqlar qaydi, reliz izohlari hamda SHA-256 nazorat summalari mavjud. Matn Xurshid Davron kutubxonasi transkripsiyasidan olingan; 1937-yilgi bibliografiyada U. Nosir tarjimon, M. Usmonov muharrir sifatida qayd etilgan. Huquqiy baho O‘zbekiston hududi bilan cheklangan; boshqa mamlakatlar bo‘yicha ruxsat tasdiqlanmagan. 1937-yilgi asl nusxa bilan to‘liq satrma-satr solishtirish da'vo qilinmaydi.
