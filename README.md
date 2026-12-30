@@ -35,3 +35,8 @@ Ochiq GitHub Release fayllarini hamma yuklab olishi mumkin. Fayl internetda topi
 ## Nomzodlarni o‘rganish ro‘yxati
 
 [1-batch — 12 ta mumtoz adabiyot nomzodi](BATCH-01-CANDIDATES.md). Bu tadqiqot ro‘yxati, nashrga tayyor yoki huquqi to‘liq tasdiqlangan fayllar ro‘yxati emas. Yuklashdan oldin aniq manba nashri, matn to‘liqligi, tahririy materiallar, litsenziya va tarqatish hududi tekshiriladi.
+
+
+## Litera original muqovalari
+
+Litera uchun yaratilgan uzbekcha muqovalar, SHA-256 nazorati va foydalanish doirasi uchun [COVER-ARTWORK.md](COVER-ARTWORK.md) sahifasiga qarang.
