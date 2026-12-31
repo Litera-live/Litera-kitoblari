@@ -61,3 +61,7 @@ Anton Chexovning **Bo‘yinga osilgan Anna** hikoyasi [litera-chekhov-anna-on-th
 
 - Anton Chexov, **G‘am** — [reliz](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-woe-2026-12-31). Cho‘lpon tarjimasi, Wikisource matn transkripsiyasi va CC BY-SA 4.0 shartlari.
 - Anton Chexov, **Vanka** — [reliz](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-vanka-2026-12-31). Wikisource matni Cho‘lpon tarjimasi sifatida ko‘rsatilgan; 1985-yilgi bibliografiya 1936-yilgi ikkinchi nashrni Cho‘lpon tarjimasi deb qayd etadi, biroq asl 1936-yilgi nusxa satrma-satr solishtirilmagan. Asosiy tarjima huquqlari O‘zbekiston va Buyuk Britaniya/YeI bilan cheklangan baholashga ega; AQSh uchun huquqiy ruxsat tasdiqlanmagan.
+
+## Yangi uch tilli asar — 2026-yil 31-dekabr
+
+Anton Chexovning **Xotin** hikoyasi [litera-chekhov-the-helpmate-2026-12-31](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-the-helpmate-2026-12-31) relizida e'lon qilindi. Wikisource sahifasi tarjimon sifatida Abdulhamid Cho‘lponni ko‘rsatadi; rasmiy Cho‘lpon merosi portalida 1933-yilgi Chexov hikoyalari to‘plamida “Xotin (Zavja)” qayd etilgan. Asl 1933-yilgi kitob matni sahifama-sahifa solishtirilmagan; Litera nashri aniq Wikisource reviziyasiga asoslanadi. Asosiy tarjima O‘zbekiston uchun PD-Uzbekistan deb ko‘rsatilgan, transkripsiya va Litera formatlash CC BY-SA 4.0.

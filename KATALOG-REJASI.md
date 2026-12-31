@@ -54,3 +54,9 @@ Asarning o‘zi jamoat mulkida bo‘lishi zamonaviy nashr, lotin yozuviga o‘gi
 
 - [G‘am — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-woe-2026-12-31): EPUB, TXT, original Litera muqovasi, manba/huquq qaydi va SHA-256.
 - [Vanka — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-vanka-2026-12-31): EPUB, TXT, original Litera muqovasi, manba/huquq qaydi va SHA-256. 1936-yilgi ikkinchi nashr bibliografiyada qayd etilgan, ammo asl nusxa satrma-satr kollatsiya qilinmagan. AQSh uchun huquqiy ruxsat tasdiqlanmagan.
+
+## 2026-yil 31-dekabr — yangi o‘zbekcha nashr
+
+- [Xotin — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-the-helpmate-2026-12-31).
+- Tarkibi: EPUB, TXT, original Litera muqovasi, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md va SHA256SUMS.txt.
+- Matn Wikisource’ning 997164-reviziyasidan olindi; sahifa tarjimon sifatida Cho‘lponni ko‘rsatadi. Rasmiy meros portali 1933-yilgi tarjimalar to‘plamida Xotin (Zavja)ni qayd etadi, ammo aynan o‘sha bosma nusxa sahifama-sahifa tekshirilmagan. Asosiy tarjima PD-Uzbekistan deb ko‘rsatilgan, Wikisource transkripsiyasi CC BY-SA 4.0.
