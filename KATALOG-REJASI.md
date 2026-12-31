@@ -49,3 +49,8 @@ Asarning o‘zi jamoat mulkida bo‘lishi zamonaviy nashr, lotin yozuviga o‘gi
 - [Bo‘yinga osilgan Anna — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31).
 - Tarkibi: EPUB, TXT, original Litera muqovasi, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md va SHA256SUMS.txt.
 - Wikisource’ning 997161-reviziyasi ishlatildi. Tarjima qatlamining va Litera formatlashi CC BY-SA 4.0; asosiy tarjima huquqlariga doir xulosa dastlabki va hududiy.
+
+## 2026-yil 31-dekabr — yangi o‘zbekcha nashrlar
+
+- [G‘am — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-woe-2026-12-31): EPUB, TXT, original Litera muqovasi, manba/huquq qaydi va SHA-256.
+- [Vanka — Cho‘lpon tarjimasi](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-vanka-2026-12-31): EPUB, TXT, original Litera muqovasi, manba/huquq qaydi va SHA-256. 1936-yilgi ikkinchi nashr bibliografiyada qayd etilgan, ammo asl nusxa satrma-satr kollatsiya qilinmagan. AQSh uchun huquqiy ruxsat tasdiqlanmagan.

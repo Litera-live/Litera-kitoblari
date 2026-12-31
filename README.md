@@ -56,3 +56,8 @@ Anton Chexovning **Eski qo‘ra** hikoyasi [litera-chekhov-the-old-house-2026-12
 ## Yangi uch tilli asar — 2026-yil 31-dekabr
 
 Anton Chexovning **Bo‘yinga osilgan Anna** hikoyasi [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31) relizida e'lon qilindi. Wikisource’ning 997161-reviziyasi Cho‘lponni tarjimon sifatida ko‘rsatadi; rasmiy Cho‘lpon bibliografiyasi bu nomni 1933-yilgi Chexov A. Hikoyalar to‘plamida qayd etadi. Wikisource transkripsiyasi va Litera formatlashi CC BY-SA 4.0 shartlari bilan tarqatiladi. Asosiy tarjima huquqlariga doir xulosa hududiy va dastlabki tahlildir, rasmiy yuridik xulosa yoki butun dunyo bo‘yicha ruxsat emas. Relizda EPUB, TXT, original Litera muqovasi, huquq/manba qaydi va SHA-256 bor.
+
+## Yangi uch tilli asarlar — 2026-yil 31-dekabr
+
+- Anton Chexov, **G‘am** — [reliz](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-woe-2026-12-31). Cho‘lpon tarjimasi, Wikisource matn transkripsiyasi va CC BY-SA 4.0 shartlari.
+- Anton Chexov, **Vanka** — [reliz](https://github.com/Litera-live/Litera-kitoblari/releases/tag/litera-chekhov-vanka-2026-12-31). Wikisource matni Cho‘lpon tarjimasi sifatida ko‘rsatilgan; 1985-yilgi bibliografiya 1936-yilgi ikkinchi nashrni Cho‘lpon tarjimasi deb qayd etadi, biroq asl 1936-yilgi nusxa satrma-satr solishtirilmagan. Asosiy tarjima huquqlari O‘zbekiston va Buyuk Britaniya/YeI bilan cheklangan baholashga ega; AQSh uchun huquqiy ruxsat tasdiqlanmagan.
